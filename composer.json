@@ -23,7 +23,7 @@
     ],
     "require": {
         "php": "^8.3",
-        "flux-se/sylius-stripe-plugin": "^1.0.8",
+        "flux-se/sylius-stripe-plugin": "^2.0.0",
         "sylius/mailer-bundle": "^2.2",
         "sylius/mollie-plugin": "^3.2.3",
         "sylius/paypal-plugin": "^2.0.8",
